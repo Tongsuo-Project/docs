@@ -1,0 +1,10 @@
+# Netlify preview redirects. Production (tongsuo.net) is Aliyun OSS and
+# uses @docusaurus/plugin-client-redirects HTML pages instead.
+/blog/2026/12/07/pqc-comment   /watch/nsa-joint-statement  301
+/blog/2026/12/07/pqc-comment/  /watch/nsa-joint-statement  301
+/docs/features/pqc-comment     /watch/nsa-joint-statement  301
+/docs/features/pqc-comment/    /watch/nsa-joint-statement  301
+/en/blog/2026/12/07/pqc-comment   /en/watch/nsa-joint-statement  301
+/en/blog/2026/12/07/pqc-comment/  /en/watch/nsa-joint-statement  301
+/en/docs/features/pqc-comment     /en/watch/nsa-joint-statement  301
+/en/docs/features/pqc-comment/    /en/watch/nsa-joint-statement  301

@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "后量子与AI冲击下的密码形势跟踪",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Tracking the cryptographic landscape under post-quantum and AI impact",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "All entries",
+    "description": "The label for the left sidebar"
+  }
+}

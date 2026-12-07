@@ -1,10 +1,9 @@
 ---
-title: 后量子与AI冲击下的密码形势跟踪
+title: 2026.12.2 NSA 联合声明
 authors: [铜锁PMC]
 tags: [后量子]
+slug: nsa-joint-statement
 ---
-
-# 2026.12.2 NSA 联合声明
 
 ## 发生了什么
 

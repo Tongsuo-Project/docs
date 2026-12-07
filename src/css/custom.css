@@ -42,3 +42,30 @@
 .footer-link:hover .footer-hover-image {
     display: block;
 }
+
+/*
+ * Navbar NEW badge for the Crypto Watch item.
+ *
+ * Off switch (pick one):
+ *   1. Remove `className: 'navbar-watch-new'` from the navbar item in docusaurus.config.ts
+ *   2. Uncomment the rule below:
+ *
+ * .navbar-watch-new::after {
+ *   display: none;
+ * }
+ */
+.navbar-watch-new::after {
+  content: 'NEW';
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0 0.35em;
+  font-size: 0.6em;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background: #e22d2d;
+  border-radius: 3px;
+  vertical-align: super;
+  white-space: nowrap;
+}
