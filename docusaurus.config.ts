@@ -146,7 +146,6 @@ const config: Config = {
           position: 'left',
           className: 'navbar-watch-new',
         },
-        {to: '/docs/minisuo', label: '铜锁迷你版', position: 'right'},
         {to: '/docs/eco', label: '生态合作', position: 'right'},
         {to: '/docs/release-note', label: '版本发布', position: 'right'},
         {to: '/docs/developers/community', label: '社区', position: 'right'},
