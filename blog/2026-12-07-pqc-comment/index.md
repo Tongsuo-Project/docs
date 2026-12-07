@@ -1,10 +1,8 @@
 ---
-sidebar_position: 3
 title: 后量子与AI冲击下的密码形势跟踪
-sidebar_label: 密码形势跟踪
-slug: /features/pqc-comment
+authors: [铜锁PMC]
+tags: [后量子]
 ---
-# 后量子与AI冲击下的密码形势跟踪
 
 ## 一、发生了什么
 
