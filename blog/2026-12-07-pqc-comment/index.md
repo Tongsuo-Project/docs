@@ -1,9 +1,8 @@
 ---
-sidebar_position: 3
-sidebar_label: 关于近期后量子密码声明的几点观察
-slug: /features/pqc-comment
+title: 后量子与AI冲击下的密码形势跟踪
+authors: [铜锁PMC]
+tags: [后量子]
 ---
-# 关于近期后量子密码声明的几点观察
 
 ## 一、发生了什么
 
