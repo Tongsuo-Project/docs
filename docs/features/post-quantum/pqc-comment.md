@@ -1,9 +1,10 @@
 ---
 sidebar_position: 3
-sidebar_label: 关于近期后量子密码声明的几点观察
+title: 后量子与AI冲击下的密码形势跟踪
+sidebar_label: 密码形势跟踪
 slug: /features/pqc-comment
 ---
-# 关于近期后量子密码声明的几点观察
+# 后量子与AI冲击下的密码形势跟踪
 
 ## 一、发生了什么
 
