@@ -73,6 +73,39 @@ const config: Config = {
       } satisfies Preset.Options,
     ],
   ],
+  plugins: [
+    [
+      '@docusaurus/plugin-content-blog',
+      {
+        id: 'watch',
+        path: './watch',
+        routeBasePath: 'watch',
+        blogTitle: '后量子与AI冲击下的密码形势跟踪',
+        blogDescription: '后量子与AI冲击下的密码形势跟踪',
+        blogSidebarTitle: '全部条目',
+        blogSidebarCount: 'ALL',
+        showReadingTime: true,
+        remarkPlugins: [remarkMath],
+        rehypePlugins: [rehypeKatex],
+        editUrl: 'https://github.com/Tongsuo-Project/docs/tree/main',
+      },
+    ],
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        redirects: [
+          {
+            from: '/blog/2026/12/07/pqc-comment',
+            to: '/watch/nsa-joint-statement',
+          },
+          {
+            from: '/docs/features/pqc-comment',
+            to: '/watch/nsa-joint-statement',
+          },
+        ],
+      },
+    ],
+  ],
   themes: [
     [
       "@easyops-cn/docusaurus-search-local",
@@ -82,6 +115,7 @@ const config: Config = {
         language: ["en", "zh"],
         highlightSearchTermsOnTargetPage: true,
         explicitSearchResultPath: true,
+        blogDir: ['blog', 'watch'],
       }),
     ],
   ],
@@ -106,6 +140,12 @@ const config: Config = {
           label: '📑 文档',
         },
         {to: '/blog', label: '🌐 博客', position: 'left'},
+        {
+          to: '/watch',
+          label: '密码形势跟踪',
+          position: 'left',
+          className: 'navbar-watch-new',
+        },
         {to: '/docs/minisuo', label: '铜锁迷你版', position: 'right'},
         {to: '/docs/eco', label: '生态合作', position: 'right'},
         {to: '/docs/release-note', label: '版本发布', position: 'right'},

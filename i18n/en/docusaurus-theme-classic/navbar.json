@@ -11,6 +11,10 @@
     "message": "Blog",
     "description": "Navbar item with label 博客"
   },
+  "item.label.密码形势跟踪": {
+    "message": "Crypto Watch",
+    "description": "Navbar item with label 密码形势跟踪"
+  },
   "item.label.GitHub": {
     "message": "GitHub",
     "description": "Navbar item with label GitHub"
