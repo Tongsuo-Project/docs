@@ -84,7 +84,7 @@ const config: Config = {
         blogDescription: '后量子与AI冲击下的密码形势跟踪',
         blogSidebarTitle: '全部条目',
         blogSidebarCount: 'ALL',
-        showReadingTime: true,
+        showReadingTime: false,
         remarkPlugins: [remarkMath],
         rehypePlugins: [rehypeKatex],
         editUrl: 'https://github.com/Tongsuo-Project/docs/tree/main',
