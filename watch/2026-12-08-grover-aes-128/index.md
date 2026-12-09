@@ -1,5 +1,5 @@
 ---
-title: 'Grover 没你想的那么可怕：AES-128 不是“只剩 64 位安全性”'
+title: 'Grover 没你想的那么可怕：量子计算对对称加密没有实际风险'
 tags: [后量子]
 slug: grover-aes-128
 ---
@@ -48,7 +48,7 @@ $2^{64}$ 次搜索已经是一个天文数字：即使一次搜索只需要1纳�
 
 综合上述结论不难看出，量子计算机对AES-128并不构成实际的威胁，并不需要因为Grover威胁而切换到256位密钥。
 
-PS：Shor算法和Grover不一样，不存在这个问题：论文[8][9]估计，一台数千个逻辑比特的量子计算机连续工作数天-数周即可破解RSA-2048或secp256k1等椭圆曲线。
+
 
 ## 参考资料
 
@@ -66,6 +66,3 @@ PS：Shor算法和Grover不一样，不存在这个问题：论文[8][9]估计�
 
 7. Google Quantum AI and Collaborators. [Quantum Error Correction Below the Surface Code Threshold](https://www.nature.com/articles/s41586-024-08449-y). Nature 638, 920–926, 2025.
 
-8. C. Gidney. [How to Factor 2048 Bit RSA Integers with Less Than a Million Noisy Qubits](https://arxiv.org/abs/2505.15917). arXiv:2505.15917, 2025.
-
-9. T. Häner et al. [Computing 256-bit Elliptic Curve Discrete Logarithms in 26 Days on a Fault-Tolerant Trapped-Ion Quantum Computer with 20,000 Qubits](https://arxiv.org/abs/2609.05625). arXiv:2609.05625, 2026.
