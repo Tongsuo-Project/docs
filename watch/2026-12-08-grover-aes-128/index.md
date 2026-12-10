@@ -1,5 +1,5 @@
 ---
-title: 'Grover 没你想的那么可怕：量子计算对对称加密没有实际风险'
+title: 'Grover 没你想的那么可怕：量子计算对对称加密没有实际威胁'
 tags: [后量子]
 slug: grover-aes-128
 ---
